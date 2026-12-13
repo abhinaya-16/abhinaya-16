@@ -1,4 +1,4 @@
-# 👋 Hi, I'm Abhinaya!
+### <a href="https://emoji.gg/emoji/3958-computer"><img src="https://cdn3.emoji.gg/emojis/3958-computer.gif" width="64px" height="64px" alt="computer"></a> welcome to Abhinaya's github...
 
 👩🏻‍💻 Software Developer sharing about my journey and learnings in tech<br/>
 👩🏻‍🎓 Studied Computer Science at York University in Toronto, Canada<br/>
