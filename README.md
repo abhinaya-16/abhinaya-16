@@ -1,4 +1,4 @@
-#👋 Hi, I'm Abhinaya!
+##👋 Hi, I'm Abhinaya!
 
 👩🏻‍💻 Software Developer sharing about my journey and learnings in tech<br/>
 👩🏻‍🎓 Studied Computer Science at York University, Toronto, Canada<br/>
