@@ -1,9 +1,9 @@
-##👋 Hi, I'm Abhinaya!
+# 👋 Hi, I'm Abhinaya!
 
 👩🏻‍💻 Software Developer sharing about my journey and learnings in tech<br/>
-👩🏻‍🎓 Studied Computer Science at York University, Toronto, Canada<br/>
+👩🏻‍🎓 Studied Computer Science at York University in Toronto, Canada<br/>
 💭 Currently learning about Spring and Spring boot in tech<br/>
-✨ Also as a side quest learning how to animate and play the guitar<br/>
+✨ Outside of work, I do side quests to animate and play the guitar<br/>
 
 ![](https://github-stats-extended.vercel.app/api?username=abhinaya-16&rank_icon=github&show_icons=true&include_all_commits=true&theme=midnight-purple)<br/>
 
@@ -26,3 +26,6 @@
 ![Krita](https://img.shields.io/badge/Krita-%23203759.svg?style=for-the-badge&logo=krita&logoColor=EEF37B)
 ![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=for-the-badge&logo=mongodb&logoColor=white)
 ![MySQL](https://img.shields.io/badge/mysql-%234479A1.svg?style=for-the-badge&logo=mysql&logoColor=white)
+![Postman](https://img.shields.io/badge/Postman-%23FF6C37.svg?style=for-the-badge&logo=postman&logoColor=white)
+![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white)
+![Eclipse](https://img.shields.io/badge/Eclipse-%23FE7A16.svg?style=for-the-badge&logo=Eclipse&logoColor=white)
