@@ -1,11 +1,11 @@
 <img align="right" width="350" alt="GIF" src="https://media4.giphy.com/media/v1.Y2lkPTc5MGI3NjExdnVhbWdqYjB3OHU0b2VjMnV4MHNtOHMxaXB3ZDF6ODVjemFobWtkayZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/IeSXccYMz3K4U/giphy.gif" />
 
-### <a href="https://emoji.gg/emoji/3958-computer"><img src="https://cdn3.emoji.gg/emojis/3958-computer.gif" width="64px" height="64px" alt="computer"></a> </t> Welcome to Abhinaya's Github 
+### <a href="https://emoji.gg/emoji/3958-computer"><img src="https://cdn3.emoji.gg/emojis/3958-computer.gif" width="64px" height="64px" alt="computer"></a> </t> Welcome to Abhinaya's GitHub 
 ⤹｡⋆ ✧･ﾟ: *✧･ﾟ:* ▒▒▒▒▒▒▒▒ *:･ﾟ✧*:･ﾟ✧ ☽˚｡˚<br/>
 
 👩🏻‍💻 Software Developer sharing about my journey and learnings in tech<br/>
 👩🏻‍🎓 Studied Computer Science at York University in Toronto, Canada<br/>
-💭 Currently learning about Spring and Spring boot in tech<br/>
+💭 Currently learning about Spring and Spring Boot in tech<br/>
 ✨ Outside of work, I do side quests to animate and play the guitar<br/>
 <br/>
 
@@ -14,13 +14,13 @@
 
 ### 💻 Tech Stack
 <!-- Badges from https://github.com/Ileriayo/markdown-badges -->
-![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white)
-![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E)
 ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54)
 ![Flask](https://img.shields.io/badge/flask-%23000.svg?style=for-the-badge&logo=flask&logoColor=white)
 ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white)
 ![Spring](https://img.shields.io/badge/spring-%236DB33F.svg?style=for-the-badge&logo=spring&logoColor=white)
+![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white)
+![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E)
 ![C](https://img.shields.io/badge/c-%2300599C.svg?style=for-the-badge&logo=c&logoColor=white)<br/>
 ![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB)
 ![TypeScript](https://img.shields.io/badge/typescript-%23007ACC.svg?style=for-the-badge&logo=typescript&logoColor=white)
