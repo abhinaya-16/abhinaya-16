@@ -1,6 +1,6 @@
 <img align="right" width="350" alt="GIF" src="https://media4.giphy.com/media/v1.Y2lkPTc5MGI3NjExdnVhbWdqYjB3OHU0b2VjMnV4MHNtOHMxaXB3ZDF6ODVjemFobWtkayZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/IeSXccYMz3K4U/giphy.gif" />
 
-### <a href="https://emoji.gg/emoji/3958-computer"><img src="https://cdn3.emoji.gg/emojis/3958-computer.gif" width="64px" height="64px" alt="computer"></a> </t> Welcome to Abhinaya's github 
+### <a href="https://emoji.gg/emoji/3958-computer"><img src="https://cdn3.emoji.gg/emojis/3958-computer.gif" width="64px" height="64px" alt="computer"></a> </t> Welcome to Abhinaya's Github 
 ⤹｡⋆ ✧･ﾟ: *✧･ﾟ:* ▒▒▒▒▒▒▒▒ *:･ﾟ✧*:･ﾟ✧ ☽˚｡˚<br/>
 
 👩🏻‍💻 Software Developer sharing about my journey and learnings in tech<br/>
