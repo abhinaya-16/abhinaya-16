@@ -1,11 +1,12 @@
-### <a href="https://emoji.gg/emoji/3958-computer"><img src="https://cdn3.emoji.gg/emojis/3958-computer.gif" width="64px" height="64px" alt="computer"></a> welcome to Abhinaya's github...
-
+### <a href="https://emoji.gg/emoji/3958-computer"><img src="https://cdn3.emoji.gg/emojis/3958-computer.gif" width="64px" height="64px" alt="computer"></a> </t> Welcome to Abhinaya's github 
+⤹｡⋆ ✧･ﾟ: *✧･ﾟ:* ▒▒▒▒▒▒▒▒ *:･ﾟ✧*:･ﾟ✧ ☽˚｡˚<br/>
 👩🏻‍💻 Software Developer sharing about my journey and learnings in tech<br/>
 👩🏻‍🎓 Studied Computer Science at York University in Toronto, Canada<br/>
 💭 Currently learning about Spring and Spring boot in tech<br/>
 ✨ Outside of work, I do side quests to animate and play the guitar<br/>
+<br/>
 
-![](https://github-stats-extended.vercel.app/api?username=abhinaya-16&rank_icon=github&show_icons=true&include_all_commits=true&theme=midnight-purple)<br/>
+![](https://github-stats-extended.vercel.app/api?username=abhinaya-16&rank_icon=github&show_icons=true&include_all_commits=true&theme=transparent)<br/>
 
 ## 💻 Tech Stack
 <!-- Badges from https://github.com/Ileriayo/markdown-badges -->
